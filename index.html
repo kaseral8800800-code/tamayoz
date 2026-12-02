@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منصة علوش التعليمية | دروس واختبارات لطلاب السابع حتى البكالوريا</title>
+<meta name="description" content="منصة علوش: دروس فيديو وملفات واختبارات وتحديات ومذاكرة جماعية لطلاب المرحلتين الإعدادية والثانوية، تعمل على الجوال حتى بدون إنترنت.">
+<meta name="theme-color" content="#0b2a6b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0e1630;--mut:#4d5675;--paper:#fbfaf5;--line:#c9d6ee;--navy:#0b2a6b;--chalk:#ffc83d;--red:#e0485b;--ok:#1f9d6b;--card:#fff;--soft:#eef2fb}
+@media(prefers-color-scheme:dark){:root{--ink:#eef1fb;--mut:#a9b2d1;--paper:#0d1226;--line:#25305a;--navy:#7fa2ff;--card:#141b36;--soft:#182044}}
+html[data-t=d]{--ink:#eef1fb;--mut:#a9b2d1;--paper:#0d1226;--line:#25305a;--navy:#7fa2ff;--card:#141b36;--soft:#182044}
+html[data-t=l]{--ink:#0e1630;--mut:#4d5675;--paper:#fbfaf5;--line:#c9d6ee;--navy:#0b2a6b;--card:#fff;--soft:#eef2fb}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.8 "IBM Plex Sans Arabic",system-ui,Tahoma,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",system-ui,sans-serif;line-height:1.35}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--chalk);outline-offset:3px}
+.w{max-width:1040px;margin:auto;padding:0 20px}
+section{padding:64px 0}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:10px}
+.lead{color:var(--mut);max-width:60ch;margin-bottom:34px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:18px;height:58px}
+.logo{font:700 21px "Reem Kufi",sans-serif;text-decoration:none;color:var(--navy);margin-inline-end:auto}
+nav a.l{font-size:15px;text-decoration:none;color:var(--mut)}
+@media(max-width:720px){nav a.l{display:none}}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;background:var(--navy);color:#fff}
+@media(prefers-color-scheme:dark){.btn{color:#0d1226}}
+.btn.o{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+/* hero: ورقة دفتر مسطّرة */
+.hero{padding:44px 0 56px}
+.sheet{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:44px 64px 44px 28px;
+ background-image:repeating-linear-gradient(transparent 0 39px,var(--line) 39px 40px);background-position:0 12px}
+.sheet:before{content:"";position:absolute;top:0;bottom:0;right:40px;width:2px;background:var(--red);opacity:.55}
+.hero h1{font-size:clamp(34px,7vw,60px);line-height:80px;margin-top:-6px}
+.hero p{font-size:19px;line-height:40px;color:var(--mut);max-width:34ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hg{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
+@media(max-width:820px){.hg{grid-template-columns:1fr}.sheet{padding:30px 54px 30px 18px}.hero h1{line-height:60px}}
+.phone{justify-self:center;width:230px;border-radius:34px;background:#0b1430;padding:12px;box-shadow:0 24px 50px -20px rgba(11,42,107,.6);transform:rotate(-3deg)}
+.scr{background:var(--paper);border-radius:24px;padding:16px 14px;min-height:300px;color:var(--ink)}
+.scr b{display:block;font:700 16px "Reem Kufi"}
+.pill{display:inline-block;background:var(--chalk);color:#2b2000;border-radius:99px;padding:2px 12px;font-size:13px;font-weight:600;margin:8px 0}
+.bar{height:9px;border-radius:9px;background:var(--soft);overflow:hidden;margin:6px 0 14px}.bar i{display:block;height:100%;background:var(--ok);border-radius:9px;width:72%}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 11px;font-size:13px;margin-top:8px;line-height:1.6}
+.q.ok{border-color:var(--ok);color:var(--ok);font-weight:600}
+/* الميزات */
+.grp{margin-top:38px}
+.grp h3{font-size:22px;color:var(--navy);padding-bottom:8px;border-bottom:2px solid var(--chalk);display:inline-block;margin-bottom:16px}
+.fl{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 34px}
+@media(max-width:720px){.fl{grid-template-columns:1fr}}
+.fl li{padding:14px 0;border-bottom:1px dashed var(--line)}
+.fl b{display:block;font-weight:600}
+.fl span{color:var(--mut);font-size:15.5px}
+/* خطوات */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+@media(max-width:720px){.steps{grid-template-columns:1fr}}
+.steps div{background:var(--soft);border-radius:16px;padding:22px;counter-increment:s}
+.steps div:before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;margin-bottom:10px}
+@media(prefers-color-scheme:dark){.steps div:before{color:#0d1226}}
+.steps h3{font-size:19px}
+/* الفئات */
+.aud{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:820px){.aud{grid-template-columns:1fr}}
+.aud div{border-top:4px solid var(--navy);background:var(--card);padding:20px;border-radius:0 0 14px 14px;border-inline:1px solid var(--line);border-bottom:1px solid var(--line)}
+.aud div:nth-child(2){border-top-color:var(--chalk)}.aud div:nth-child(3){border-top-color:var(--ok)}
+.aud h3{font-size:20px;margin-bottom:6px}.aud p{color:var(--mut);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:8px 16px;border-radius:99px;background:var(--soft);font-weight:500}
+.band{background:var(--navy);color:#fff}
+@media(prefers-color-scheme:dark){.band{background:#16204a;color:var(--ink)}}
+.band .lead{color:inherit;opacity:.85}
+.band ul{padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:12px 30px}
+@media(max-width:720px){.band ul{grid-template-columns:1fr}}
+.band li:before{content:"✓";color:var(--chalk);font-weight:700;margin-inline-end:10px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:left;font-size:22px;line-height:1;color:var(--navy)}
+details[open] summary:after{content:"−"}
+details p{color:var(--mut);margin-top:8px;font-size:16px}
+.end{text-align:center}.end .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:15px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#pg{position:fixed;top:0;right:0;height:3px;width:0;background:var(--chalk);z-index:9}
+.ic{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:10px;width:38px;height:38px;cursor:pointer;font-size:17px}
+.btn.g{background:#1f9d6b;color:#fff}.btn.p{background:var(--chalk);color:#2b2000}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.tabs button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 18px;font:500 15px inherit;font-family:inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media(prefers-color-scheme:dark){.tabs button[aria-pressed=true]{color:#0d1226}}
+.srch{width:100%;max-width:420px;padding:11px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;margin-bottom:18px}
+.fx{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:720px){.fx{grid-template-columns:1fr}}
+.fx details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fx details[open]{border-color:var(--navy);box-shadow:0 10px 26px -18px var(--navy)}
+.fx small{color:var(--navy);font-weight:600;display:block;font-size:12.5px}
+.opt{display:block;width:100%;text-align:right;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 10px;margin-top:6px;font:inherit;font-size:13.5px;color:var(--ink);cursor:pointer}
+.opt.r{background:#1f9d6b;color:#fff;border-color:#1f9d6b}.opt.w{background:var(--red);color:#fff;border-color:var(--red)}
+.pts{float:left;font-weight:700;color:var(--ok)}
+.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px;text-align:right}
+@media(max-width:820px){.ct{grid-template-columns:1fr}}
+.ct a,.ct div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-decoration:none}
+.ct b{display:block;font-size:17px}.ct span{color:var(--mut);font-size:14.5px}
+.fab{position:fixed;left:16px;bottom:16px;z-index:8;width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3);text-decoration:none;font-size:26px}
+.bar2{display:none}
+@media(max-width:720px){.bar2{display:flex;gap:8px;position:fixed;bottom:0;right:0;left:0;z-index:7;padding:10px 12px;background:var(--paper);border-top:1px solid var(--line)}.bar2 .btn{flex:1;text-align:center;padding:11px 8px}.fab{bottom:74px}body{padding-bottom:64px}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="logo" href="#top">منصة علوش</a><a class="l" href="#features">الميزات</a><a class="l" href="#how">كيف تعمل</a><a class="l" href="#who">لمن</a><a class="l" href="#faq">أسئلة</a><button class="ic" id="th" aria-label="تبديل الوضع الداكن">◐</button><a class="btn" href="https://play.google.com/store/apps/details?id=com.aloosh.platform" target="_blank" rel="noopener">حمّل التطبيق</a></div></nav><div id="pg"></div>
+
+<header class="hero" id="top"><div class="w hg">
+ <div class="sheet">
+  <h1>مذاكرتك كلها في مكان واحد</h1>
+  <p>دروس فيديو وملفات واختبارات وتحديات مع أصدقائك، لطلاب السابع حتى البكالوريا. تعمل على جوالك، حتى بدون إنترنت.</p>
+  <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.aloosh.platform" target="_blank" rel="noopener">حمّل من Google Play</a><a class="btn g" href="https://chat.whatsapp.com/KzfkxAKFEAe3QKa3Lj7a0L?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener">انضم لكروب واتساب</a></div>
+ </div>
+ <div class="phone" aria-hidden="true"><div class="scr"><b>جرّب الآن 👇</b><span class="pill">🔥 <span id="st">3</span> أيام</span><span class="pts" id="pt">0 نقطة</span>
+  <div class="bar"><i id="pb" style="width:20%"></i></div>
+  <div class="q" id="qq">ما ناتج 7 × 8؟</div>
+  <button class="opt" data-a="0">54</button><button class="opt" data-a="1">56</button><button class="opt" data-a="0">63</button><div class="q" id="fb" style="display:none"></div></div></div></div>
+</div></header>
+
+<section id="features"><div class="w">
+ <h2>جولة داخل المنصة</h2>
+ <p class="lead">اضغط على أي ميزة لتقرأ شرحها كاملاً، أو ابحث عنها بالاسم.</p>
+ <div class="tabs" id="tb" role="group" aria-label="أقسام الميزات"></div>
+ <input class="srch" id="sr" type="search" placeholder="ابحث عن ميزة… مثل: اختبار، غرف، إنترنت" aria-label="بحث في الميزات">
+ <div class="fx" id="fx"></div><p class="lead" id="em" style="display:none;margin-top:14px">لا توجد ميزة بهذا الاسم. جرّب كلمة أخرى.</p>
+</div></section>
+
+<section id="how" style="background:var(--soft)"><div class="w">
+ <h2>تبدأ في دقيقة</h2>
+ <p class="lead">لا تعقيد ولا إعدادات طويلة.</p>
+ <div class="steps">
+  <div><h3>أنشئ حسابك</h3><p>اكتب اسمك الكامل، وسجّل برقم هاتفك أو ببريدك الإلكتروني مع كلمة مرور، ثم اختر صفك. إن سجّلت بالبريد تصلك رسالة تحقق. وإن دعاك صديق فاكتب كوده واحصل على 50 نقطة.</p></div>
+  <div><h3>اختر مادتك</h3><p>افتح المادة ثم الوحدة، وشاهد الدرس، وحمّل الملخص، ثم حلّ الاختبار لتعرف مستواك. نزّل ما تريده لتفتحه لاحقاً بلا إنترنت.</p></div>
+  <div><h3>تابع تقدمك</h3><p>كل نشاط يمنحك نقاطاً، وسلسلة أيامك تكبر كلما ذاكرت. ادخل غرفة مذاكرة مع زملائك أو تحدَّ صديقاً، وراقب ترتيبك في صفك.</p></div>
+ </div>
+</div></section>
+
+<section id="who"><div class="w">
+ <h2>لمن تصلح علوش؟</h2><p class="lead">لكل من يشارك في رحلة التعلّم.</p>
+ <div class="aud">
+  <div><h3>الطالب</h3><p>مرجع واحد لكل المواد، ومذاكرة بحافز يومي ومنافسة ودّية، بدل التنقل بين مجموعات وملفات متفرقة.</p></div>
+  <div><h3>الأستاذ</h3><p>لوحة لنشر الدروس والملفات والاختبارات وإرسال الإعلانات لصف محدد أو لمرحلة كاملة، فيصل محتواك مرتباً لطلابك.</p></div>
+  <div><h3>ولي الأمر</h3><p>بيئة تعليمية بلا إعلانات، وإشراف على المحتوى الاجتماعي، وخصوصية واضحة، وحذف الحساب متاح في أي وقت.</p></div>
+ </div>
+ <h3 style="margin:38px 0 14px;font-size:20px">الصفوف المشمولة</h3>
+ <div class="chips"><span>السابع</span><span>الثامن</span><span>التاسع</span><span>العاشر</span><span>الحادي عشر</span><span>بكالوريا علمي</span><span>بكالوريا أدبي</span></div>
+</div></section>
+
+<section class="band"><div class="w">
+ <h2>خصوصيتك قبل كل شيء</h2>
+ <p class="lead">نجمع أقل ما يلزم لتشغيل حسابك، ونكتب لك بوضوح ماذا نفعل بالبيانات.</p>
+ <ul>
+  <li>لا إعلانات ولا تتبع لأغراض الدعاية.</li>
+  <li>لا نبيع بياناتك ولا نشاركها مع معلنين.</li>
+  <li>كلمة مرورك لا تُحفظ كنص صريح.</li>
+  <li>تحقق من البريد الإلكتروني واستعادة كلمة المرور.</li>
+  <li>حذف حسابك وبياناتك بنفسك من داخل التطبيق.</li>
+  <li>سياسة خصوصية وشروط استخدام وبلاغ حقوق ملكية متاحة داخل المنصة.</li>
+ </ul>
+</div></section>
+
+<section id="faq"><div class="w" style="max-width:760px">
+ <h2>أسئلة شائعة</h2>
+ <details><summary>هل المنصة مجانية؟</summary><p>تفاصيل الاشتراك وما يتاح مجاناً يحددها فريق المنصة وأساتذتها، وتجدها داخل التطبيق أو عبر قناتنا على تيليجرام.</p></details>
+ <details><summary>هل تعمل بدون إنترنت؟</summary><p>نعم. نزّل الدروس والاختبارات التي تريدها وافتحها لاحقاً بلا اتصال. وباقي المحتوى يحتاج إنترنتاً.</p></details>
+ <details><summary>هل تعمل على الجوالات الضعيفة؟</summary><p>نعم. تفعّل المنصة وضعاً خفيفاً تلقائياً على الأجهزة والشبكات الضعيفة ليبقى التنقل سلساً.</p></details>
+ <details><summary>كيف أسجّل؟</summary><p>برقم هاتفك أو ببريدك الإلكتروني، ثم تختار صفك. إن سجّلت بالبريد فسنرسل لك رابط تحقق.</p></details>
+ <details><summary>نسيت كلمة المرور، ماذا أفعل؟</summary><p>إن سجّلت بالبريد استعمل «نسيت كلمة المرور» من شاشة الدخول. وللمساعدة الأخرى راسلنا على البريد أدناه.</p></details>
+ <details><summary>كيف أحذف حسابي؟</summary><p>من صفحة «حذف الحساب والبيانات» داخل المنصة، بكلمة مرورك. وتُحذف بياناتك وفق سياسة الخصوصية.</p></details>
+ <details><summary>أنا أستاذ، كيف أنشر محتواي؟</summary><p>راسلنا ببريدك أو عبر تيليجرام لتفعيل حساب أستاذ، وتحتاج إلى تأكيد أنك تملك حقوق نشر المحتوى.</p></details>
+</div></section>
+
+<section id="join" style="background:var(--soft)"><div class="w end">
+ <h2>ابدأ المذاكرة اليوم</h2>
+ <p class="lead" style="margin-inline:auto">حمّل التطبيق، وانضم لكروبنا لتصلك الإعلانات، وتواصل معنا لأي سؤال.</p>
+ <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.aloosh.platform" target="_blank" rel="noopener">حمّل من Google Play</a><a class="btn g" href="https://chat.whatsapp.com/KzfkxAKFEAe3QKa3Lj7a0L?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener">كروب واتساب</a><a class="btn o" href="https://t.me/aloosh_edu" target="_blank" rel="noopener">قناة تيليجرام</a></div>
+ <div class="ct">
+  <div><b>اتصل أو راسلنا واتساب</b><span dir="ltr" id="ph">0996348439</span><br><a class="btn p" style="margin:8px 6px 0 0;padding:8px 16px" href="https://wa.me/963996348439" target="_blank" rel="noopener">واتساب</a> <a class="btn o" style="margin-top:8px;padding:8px 16px" href="tel:+963996348439">اتصال</a> <button class="btn o" style="margin-top:8px;padding:8px 16px;font:inherit" id="cp">نسخ الرقم</button></div>
+  <a href="mailto:kaseral8800800@gmail.com"><b>البريد الإلكتروني</b><span dir="ltr">kaseral8800800@gmail.com</span></a>
+  <a href="https://chat.whatsapp.com/KzfkxAKFEAe3QKa3Lj7a0L?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener"><b>كروب القناة</b><span>إعلانات وأسئلة وأخبار المنصة أولاً بأول.</span></a>
+ </div>
+</div></section>
+
+<footer><div class="w">
+ <span>© <span id="y">2026</span> منصة علوش التعليمية. جميع الحقوق محفوظة.</span>
+ <span>تطوير: علي عبدالرحمن العلي</span>
+ <span dir="ltr">0996348439</span>
+</div></footer>
+<a class="fab" href="https://wa.me/963996348439" target="_blank" rel="noopener" aria-label="راسلنا على واتساب">💬</a>
+<div class="bar2"><a class="btn" href="https://play.google.com/store/apps/details?id=com.aloosh.platform" target="_blank" rel="noopener">حمّل التطبيق</a><a class="btn g" href="https://chat.whatsapp.com/KzfkxAKFEAe3QKa3Lj7a0L?s=cl&p=a&mlu=4&ilr=4&iam=2" target="_blank" rel="noopener">كروب واتساب</a></div>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var G=[["learn","التعلّم"],["fun","الحافز والمنافسة"],["soc","مع الآخرين"],["tool","الحساب والأدوات"]];
+var D=[
+["learn","دروس فيديو منظمة","كل مادة مقسّمة إلى وحدات ودروس. تشاهد الفيديو وتكمل من آخر نقطة توقفت عندها، وتُحتسب مشاهدتك ضمن تقدمك في المادة."],
+["learn","مكتبة الملفات","ملخصات وأوراق عمل بصيغة PDF لكل صف. تفتحها داخل التطبيق أو تنزّلها لتبقى معك بلا إنترنت."],
+["learn","اختبارات بتصحيح فوري","أسئلة اختيار من متعدد تظهر نتيجتها في الحال مع أخطائك، وتجمع نقاطاً على كل إجابة صحيحة، وتراجع نتائجك السابقة لتعرف أين تتحسن."],
+["learn","عدّاد الامتحان","عدّاد تنازلي يظهر في الشاشة الرئيسية يريك كم بقي على امتحانك، ليبقى هدفك واضحاً وتوزّع وقتك."],
+["learn","مختبر اللغة الإنجليزية","تسميع صوتي تتحدث فيه بإذنك للميكروفون، وترجمة لأي نص تكتبه. تسجيلاتك لا تُخزَّن على خوادمنا."],
+["learn","التعلم بدون إنترنت","نزّل الدروس والاختبارات التي تريدها وافتحها في أي مكان. وتعمل المنصة بوضع خفيف تلقائي على الأجهزة والشبكات الضعيفة."],
+["fun","النقاط والمستويات","كل نشاط من مشاهدة وحل اختبار يمنحك نقاطاً وخبرة، وترتقي بمستوى يعكس جهدك."],
+["fun","سلسلة الأيام","ذاكر كل يوم فتطول سلسلتك، وتذكّرك المنصة حتى لا تنقطع. هي أبسط طريقة لبناء عادة مذاكرة ثابتة."],
+["fun","الإنجازات والشارات","شارات تُفتح عند بلوغ أهداف مثل إكمال عدد من الاختبارات أو الحفاظ على سلسلة طويلة."],
+["fun","لوحة الصدارة","ترتيب بين طلاب صفك بحسب النقاط، لتنافس بروح رياضية وتعرف موقعك."],
+["fun","التحديات والمسابقات","تحدَّ صديقاً في أسئلة المادة، وشارك في بطولات ومسابقات مراجعة أسبوعية."],
+["fun","دعوة الأصدقاء","لكل طالب كود دعوة خاص. حين يسجّل صديقك به تحصل على 50 نقطة هدية."],
+["soc","غرف المذاكرة","ادخل غرفة مع زملائك بمؤقت تركيز مشترك، فترى من يذاكر معك فتلتزم أكثر وتقل المشتتات."],
+["soc","أصدقاء المذاكرة","أضف زملاءك لتتابعوا تقدم بعضكم وتتشاركوا الحماس."],
+["soc","القصص والأسئلة","شارك إنجازاً أو اسأل سؤالاً يراه زملاؤك. القصص تنتهي صلاحيتها تلقائياً، والمحتوى تحت إشراف الإدارة وفيه إبلاغ عن أي إساءة."],
+["soc","إعلانات الأساتذة","تصلك تنبيهات الامتحانات والمحتوى الجديد الخاصة بصفك أو بمرحلتك فقط، فلا تضيع بين الرسائل."],
+["tool","حساب بهاتفك أو بريدك","سجّل برقم هاتفك أو ببريدك. حسابات البريد تُوثَّق برسالة تحقق وتتيح استعادة كلمة المرور. وكلمة مرورك لا تُحفظ كنص صريح."],
+["tool","وضع داكن مريح للعين","تبدّل المنصة بين الفاتح والداكن ليناسب مذاكرتك ليلاً."],
+["tool","خصوصية وحذف الحساب","لا إعلانات ولا بيع للبيانات، وتحذف حسابك وبياناتك بنفسك من داخل التطبيق في أي وقت."]
+];
+var cur="all",q="";
+function draw(){
+ var h="",n=0;
+ D.forEach(function(d,i){
+  if(cur!=="all"&&d[0]!==cur)return;
+  if(q&&(d[1]+d[2]).indexOf(q)<0)return;
+  var g=G.filter(function(x){return x[0]===d[0]})[0][1];n++;
+  h+='<details><summary><small>'+g+'</small>'+d[1]+'</summary><p>'+d[2]+'</p></details>';
+ });
+ $("fx").innerHTML=h;$("em").style.display=n?"none":"block";
+}
+function tabs(){
+ var h='<button aria-pressed="'+(cur==="all")+'" data-k="all">الكل</button>';
+ G.forEach(function(g){h+='<button aria-pressed="'+(cur===g[0])+'" data-k="'+g[0]+'">'+g[1]+'</button>'});
+ $("tb").innerHTML=h;
+}
+$("tb").onclick=function(e){var k=e.target.getAttribute("data-k");if(k){cur=k;tabs();draw()}};
+$("sr").oninput=function(){q=this.value.trim();draw()};
+tabs();draw();
+/* اختبار تجريبي حي */
+var pts=0,done=false;
+document.querySelector(".scr").addEventListener("click",function(e){
+ var b=e.target.closest(".opt");if(!b||done)return;done=true;
+ var ok=b.getAttribute("data-a")==="1",f=$("fb");
+ b.className="opt "+(ok?"r":"w");
+ if(ok){pts=10;$("pt").textContent="10 نقاط";$("st").textContent="4";$("pb").style.width="45%";f.textContent="أحسنت! +10 نقاط وسلسلتك صارت 4 أيام";f.className="q ok"}
+ else{f.textContent="الصحيح 56. المنصة تريك خطأك لتتعلم منه";f.className="q"}
+ f.style.display="block";
+ setTimeout(function(){done=false;document.querySelectorAll(".opt").forEach(function(o){o.className="opt"});f.style.display="none"},3800);
+});
+/* تقدم القراءة */
+addEventListener("scroll",function(){var h=document.documentElement;$("pg").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+/* الوضع الداكن اليدوي */
+var th=$("th");th.onclick=function(){var r=document.documentElement,d=r.getAttribute("data-t")==="d";r.setAttribute("data-t",d?"l":"d")};
+/* نسخ الرقم */
+$("cp").onclick=function(){var b=this,ok=function(){b.textContent="تم النسخ ✓";setTimeout(function(){b.textContent="نسخ الرقم"},1800)};
+ try{navigator.clipboard.writeText("0996348439").then(ok)}catch(e){ok()}};
+})();
+</script>
+</body>
+</html>
